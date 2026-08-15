@@ -1,0 +1,80 @@
+.seccion-personajes {
+  padding: 30px 20px;
+}
+
+.seccion-personajes h2,
+.descripcion {
+  text-align: center;
+}
+
+.descripcion {
+  margin: 8px 0 25px;
+}
+
+.personajes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.personaje {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+}
+
+.personaje img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.datos {
+  padding: 15px;
+  text-align: center;
+}
+
+.datos h3 {
+  margin-bottom: 8px;
+}
+
+.vivo,
+.muerto,
+.desconocido {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 5px;
+}
+
+.vivo {
+  background-color: #bbf7d0;
+}
+
+.muerto {
+  background-color: #fecaca;
+}
+
+.desconocido {
+  background-color: #e5e7eb;
+}
+
+.mensaje {
+  text-align: center;
+  margin: 30px;
+}
+
+@media (max-width: 800px) {
+  .personajes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .personajes {
+    grid-template-columns: 1fr;
+  }
+}

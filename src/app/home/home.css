@@ -1,0 +1,31 @@
+.home {
+  padding: 40px 20px;
+}
+
+.presentacion {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 35px;
+}
+
+.presentacion h2 {
+  margin-bottom: 15px;
+}
+
+.presentacion p {
+  margin-bottom: 15px;
+}
+
+.presentacion a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 18px;
+  background-color: #2d1f37;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}

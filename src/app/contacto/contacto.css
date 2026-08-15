@@ -1,0 +1,47 @@
+.contacto {
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.contacto > p {
+  margin: 8px 0 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background-color: white;
+  text-align: left;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #9ca3af;
+  border-radius: 5px;
+}
+
+small {
+  color: #b91c1c;
+}
+
+button {
+  margin-top: 8px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2d1f37;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2d1f37;
+}

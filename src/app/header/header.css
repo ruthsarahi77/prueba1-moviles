@@ -1,0 +1,33 @@
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background-color: #2d1f37;
+  color: white;
+}
+
+.header-nav h1 {
+  font-size: 1.5rem;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-bar a {
+  text-decoration: none;
+  color: white;
+}
+
+.nav-bar a:hover {
+  color: #9ee37d;
+}
+
+@media (max-width: 600px) {
+  .header-nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
